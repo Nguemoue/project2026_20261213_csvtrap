@@ -1,0 +1,4 @@
+nom;telephone;montant;note
+Amina;+237612345678;-1500;ras
+Paul;612345678;-12,50;"déjà payé"
+Compta;0023769999999;-1+2;"=HYPERLINK(""https://example.com"")"

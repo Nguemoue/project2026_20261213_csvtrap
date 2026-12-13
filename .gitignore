@@ -1,0 +1,4 @@
+*.csvtrap.bak
+*.csvtrap.tmp
+vendor/
+.DS_Store
